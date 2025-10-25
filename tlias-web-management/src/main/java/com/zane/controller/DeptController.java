@@ -58,4 +58,14 @@ public class DeptController {
         deptService.deleteById(id);
         return Result.success();
     }
+    /**
+     * 添加部门
+     *
+     */
+    @PostMapping("/depts")
+    public Result add(@RequestBody Dept dept) {
+        System.out.println("添加部门数据" + dept);
+        deptService.add(dept);
+        return Result.success();
+    }
 }
